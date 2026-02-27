@@ -1,0 +1,128 @@
+:root {
+  --ag-bg: #050505;
+  --ag-surface: #1f1f1f;
+  --ag-border: #203a5b;
+  --ag-text: #f5f5f5;
+  --ag-muted: #b9c0cc;
+  --ag-gold: #c9a867;
+  --ag-gold-hover: #b99652;
+}
+
+body {
+  background-color: var(--ag-bg);
+  color: var(--ag-text);
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+}
+
+.navbar-ag {
+  background-color: #040404;
+  border-bottom: 1px solid var(--ag-border);
+}
+
+.brand-ag,
+.brand-ag:hover {
+  color: var(--ag-gold);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.navbar-ag .nav-link {
+  color: var(--ag-text);
+}
+
+.navbar-ag .nav-link.active,
+.navbar-ag .nav-link:hover,
+.navbar-ag .logout-link:hover {
+  color: var(--ag-gold);
+}
+
+.logout-link {
+  color: var(--ag-text);
+  text-decoration: none;
+}
+
+.page-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+.card-ag {
+  background-color: var(--ag-surface);
+  border: 1px solid var(--ag-border);
+  border-radius: 0.625rem;
+}
+
+.btn-gold {
+  background: var(--ag-gold);
+  color: #fff;
+  border: 0;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+  background: var(--ag-gold-hover);
+  color: #fff;
+}
+
+.text-gold {
+  color: var(--ag-gold);
+}
+
+.text-muted-ag {
+  color: var(--ag-muted);
+}
+
+.login-page,
+.logout-page {
+  min-height: calc(100vh - 64px);
+}
+
+.login-page {
+  min-height: 100vh;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 540px;
+  padding: 2rem;
+}
+
+.form-control-ag {
+  background: transparent;
+  border: 1px solid var(--ag-border);
+  color: var(--ag-text);
+}
+
+.form-control-ag::placeholder {
+  color: #7f8b9b;
+}
+
+.form-control-ag:focus {
+  color: var(--ag-text);
+  background: transparent;
+  border-color: var(--ag-border);
+  box-shadow: 0 0 0 0.2rem rgba(201, 168, 103, 0.15);
+}
+
+.table-ag {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--ag-text);
+  --bs-table-border-color: var(--ag-border);
+  margin-bottom: 0;
+}
+
+.table-ag thead th {
+  color: var(--ag-gold);
+  font-weight: 600;
+}
+
+.table-ag th,
+.table-ag td {
+  padding: 1rem 1.2rem;
+}
+
+.laporan-container {
+  max-width: 760px;
+}
